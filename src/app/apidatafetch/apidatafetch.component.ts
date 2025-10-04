@@ -29,6 +29,7 @@ export class ApidatafetchComponent {
         console.log(this.usersp);
       }).catch((err) => {
         console.log("Something went werong",err);
+        console.log("Inside catch block");
       });
 
   }
