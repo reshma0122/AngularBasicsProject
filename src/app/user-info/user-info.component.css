@@ -1,0 +1,16 @@
+.user-table {
+  width: 70%;
+  margin: auto;
+  border-collapse: collapse; /* makes borders neat */
+  text-align: center;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid black; /* row + column border */
+  padding: 10px;
+}
+
+.user-table th {
+  background-color: #f2f2f2;
+}

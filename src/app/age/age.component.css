@@ -1,0 +1,30 @@
+.myclass{
+    color: purple;
+    background-color: yellow;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: auto           ;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+
+.adminclass{
+    color: orange;
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid white;
+    margin: auto           ;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.userclass{
+    color: blue;
+    background-color: lightgrey;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: auto           ;
+    font-weight: bold;
+    font-size: 30px;
+}

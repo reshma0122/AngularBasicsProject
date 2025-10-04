@@ -1,0 +1,25 @@
+<input type="text" [(ngModel)]="filterText" placeholder="Search by name or course or gender">
+<br><br>
+<button (click)="addStudent()">Add Student</button>
+<br><br>
+<h3>Student List</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+            <th>DOB</th>
+            <th>Gender</th>
+        </tr>   
+    </thead>
+    <tbody>
+        <tr *ngFor="let student of students | nameFilter:filterText">
+            <td>{{student.name}}</td>
+            <td>{{student.course}}</td>
+            <td>{{student.marks}}</td>
+            <td>{{student.dob | date:'shortDate'}}</td>
+            <td>{{student.gender}}</td>
+        </tr>
+    </tbody>
+</table>

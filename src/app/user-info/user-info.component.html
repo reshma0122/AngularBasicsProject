@@ -1,0 +1,23 @@
+<button (click) ="getUserDataFromService()">Request data from user service</button>
+<br>
+<input type="text" [(ngModel)]="id"/> <br>
+<input type="text" [(ngModel)]="name"/> <br>
+<input type="text" [(ngModel)]="age"/> <br>
+<button (click)="addNewUser()">Add User</button>
+<br><br>
+<table *ngIf="userInfo.length>0" class="user-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let user of userInfo">
+            <td>{{user.id}}</td>
+            <td>{{user.name}}</td>
+            <td>{{user.age}}</td>
+        </tr>
+    </tbody>
+</table>

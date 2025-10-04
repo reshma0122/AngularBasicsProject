@@ -1,0 +1,12 @@
+.main{
+    text-align: center;
+    margin: 50px 80px 20px 245px;
+    padding: 30px;
+    background-color: lightgrey;
+    border-radius: 10px;
+    /*font-size: 20px;
+    color: blue;
+    font-weight: bold;
+    text-decoration: underline;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1); */
+}

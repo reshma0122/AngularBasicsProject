@@ -1,0 +1,43 @@
+<form #customerForm="ngForm">
+    <h2>Template Driven Form</h2>
+    <label for="custname">Customer Name:</label>
+    <input type="text" id="custname" name="custname" [(ngModel)] ="customerName" required />
+    <br><br>
+    <label>Terms & Condition</label>
+    <input type="checkbox" id="terms" name="terms" [(ngModel)]="terms" />
+    <br><br>
+    <label>Type of Customer</label>
+    <select id="type" name="type" [(ngModel)]="customerType" required>
+        <option>Premium</option>
+        <option>Standard</option>
+    </select>
+    <br><br>
+    <label>Any Comments</label>
+    <textarea id="comments" name="comments" [(ngModel)]="description"></textarea>
+    <br><br>
+    <button type="button" (click)="add(customerForm)" [disabled]="customerForm.invalid">Submit</button>
+    <button type="button" (click)="loaddata(customerForm)">Load Data</button>
+</form>
+<!-- <p>Customer Name: {{customerDetails.name}}</p>
+<p>Customer Type: {{customerDetails.type}}</p>
+<p>Customer Description: {{customerDetails.desc}}</p>
+<p>Customer Terms: {{customerDetails.terms}}</p> -->
+
+<table>
+    <thead>
+        <tr>
+            <th>Customer Name</th>
+            <th>Customer Type</th>
+            <th>Customer Description</th>
+            <th>Customer Terms</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let cust of customersArray">
+            <td>{{cust.custname}}</td>
+            <td>{{cust.type}}</td>
+            <td>{{cust.comments}}</td> 
+            <td>{{cust.terms}}</td>
+        </tr>
+    </tbody>
+</table>

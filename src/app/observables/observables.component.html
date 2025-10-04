@@ -1,0 +1,18 @@
+<!-- <button (click)="display()">Show Observable</button><br>
+<button (click)="displaySquareObservables()">Display Square of Array number</button><br>
+<button (click)="displayEvenObservable()">Show even of numbers[1,2,3,4,5,6,7,8,9,10]</button><br>
+<button (click)="diplayResult()">Show result- Square and filter</button><br>
+<button (click)="start()">Start Counter</button><br>
+<button (click)="stop()">Stop Counter</button><br> -->
+<!-- {{time}}  -->
+ <button (click)="unsubscribe()">Unsubscribe</button><br>
+ <h1>{{name$ | async}}</h1><br>
+ <h1>{{student | json}}</h1>
+ <ul>
+   <li *ngFor="let name of name$ | async">
+        {{ name }}
+      </li>
+ </ul>
+ <h1 *ngFor="let num of no$ | async">
+{{num}}
+ </h1>

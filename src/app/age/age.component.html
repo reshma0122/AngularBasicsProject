@@ -1,0 +1,121 @@
+<!-- <h1>Uing ngIf</h1> -->
+<!-- <input type="number" placeholder="enter your age"[(ngModel)]="age"/>
+<h3 class="mt-4"> Age entered is {{age}}</h3>
+<p *ngIf="age<1 || age>100">Invalid age</p>
+<p *ngIf="age>=1 && age<=100">
+    <span *ngIf="age>=18">You are major</span> 
+    <span *ngIf="age<18">You are minor</span> 
+</p> -->
+<!-- <div *ngIf="isAdmin else user">
+    <h1>Hello Admin</h1>
+</div>
+<ng-template #user>
+    <h1>Hello User</h1>
+</ng-template> -->
+<!-- <h1>find the greatest num</h1>
+<input type="text" placeholder="enter num1" [(ngModel)]="num1"/>
+<input type="text" placeholder="enter num2" [(ngModel)]="num2"/>
+<div *ngIf="num1>num2; else part2">
+    <h1>{{num1}} is greater</h1>
+</div>
+<ng-template #part2>
+    <h1>{{num2}} is smaller</h1>
+</ng-template> -->
+
+<!-- <h1>Using For Loop</h1>
+<br> -->
+<!-- <h1 *ngFor="let num of numbers">{{num}}</h1>
+<ol *ngFor="let name of names">
+    <li>{{name}}</li>
+</ol> -->
+<!-- <table>
+    <thead>
+        <tr>
+            <th>First value</th>
+            <th>Last Value</th>
+            <th>Odd Value</th>
+            <th>Even Value</th>
+            <th>Index Value</th>
+            <th>Emp ID</th>
+            <th>Emp Name</th>
+            <th>Emp Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let emp of employees;first as f; last as l; odd as o; even as e; index as i">
+            <td>{{f}}</td>
+            <td>{{l}}</td>
+            <td>{{o}}</td>
+            <td>{{e}}</td>
+            <td>{{i}}</td>
+            <td>{{emp.eid}}</td>
+            <td>{{emp.ename}}</td>
+            <td>{{emp.eage}}</td>
+        </tr>
+    </tbody>
+</table>
+<div *ngFor="let emp of employees; odd as o; even as e">
+    <h1 style='background-color: pink;' *ngIf="o else flag" >{{emp.ename}}</h1>
+    <ng-template #flag>
+        <h1 style='background-color: lightgreen;'>{{emp.ename}} {{emp.eid}} {{emp.eage}}</h1>
+    </ng-template>
+</div> -->
+<!-- 
+<h1>Using ngSwitch</h1>
+<br>
+<input type="number" placeholder="enter number" [(ngModel)]="dayValue"/>
+<h3 class="mt-4">Day entered is {{dayValue}}</h3>
+<div [ngSwitch]="dayValue">
+    <p *ngSwitchCase="1">SUNDAY</p>
+    <p *ngSwitchCase="2">MONDAY</p>
+    <p *ngSwitchCase="3">TUESDAY</p>
+    <p *ngSwitchCase="4">WEDNESDAY</p>
+    <p *ngSwitchCase="5">THURSDAY</p>
+    <p *ngSwitchCase="6">FRIDAY</p>
+    <p *ngSwitchCase="7">SATURDAY</p>
+    <p *ngSwitchDefault>Invalid day</p>
+</div> -->
+
+<!-- <h1>Attribute Directive ngStyle</h1>
+<br>
+<h1 style="color: red;">static styles attribute</h1>
+<div *ngIf="isAdmin else user">
+    <h1 [ngStyle]="{'color':colorVariable,'background-color':'wheat'}">Hello admin</h1>
+</div>
+<ng-template #user>
+    <h1 [ngStyle]="{'color': adminTextColor,'border':'2px solid brown'}">Hello user</h1>
+</ng-template>
+<br>
+<p [ngStyle]="sampleStyle">Lorem ipsum dolor sit amet consectetur   adipisicing elit. Assumenda, maiores accusamus maxime, voluptas natus enim autem quisquam doloremque esse fugiat minima dolor totam deleniti cum tempore sint provident eum necessitatibus!</p>
+<br>
+<i [style.color]="colorVariable">This is italic tag</i>
+<br> -->
+
+
+<!-- <h1>Using ngSwitch</h1>
+<br>
+<input type="text" placeholder="enter character" [(ngModel)]="vowels"/>
+<h3 class="mt-4">Character entered is {{vowels}}</h3>
+<div [ngSwitch]="vowels">
+    <p *ngSwitchCase="'a'">Vowel</p>
+    <p *ngSwitchCase="'i'">Vowel</p>
+    <p *ngSwitchCase="'e'">Vowel</p>
+    <p *ngSwitchCase="'o'">Vowel</p>
+    <p *ngSwitchCase="'u'">Vowel</p>
+    <p *ngSwitchDefault>Empty character</p>
+</div>  -->
+
+
+<h1>Attribute Directive ngClass</h1>
+<div class="myclass"> My Class Content</div>
+<br>
+<!-- <h1 [ngClass]="'adminclass'">Hello Admin</h1> -->
+ <div *ngIf="isAdmin else user1">
+    <h1 [ngClass]="'adminclass'">Hello Admin</h1>
+</div>
+<ng-template #user1>
+    <h1 [ngClass]="'userclass'">Hello User</h1>
+</ng-template>
+<br>
+
+<h1 [ngClass]="isAdmin ? 'adminclass':'userclass'">Hello anonymous</h1>

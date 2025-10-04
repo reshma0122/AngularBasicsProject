@@ -1,0 +1,11 @@
+<input type="number" placeholder="Enter first number" class="form-control" [(ngModel)]="num1"/>
+<br>
+<!-- <p>Number : {{num1}}</p> -->
+<input type="number" placeholder="Enter second number" class="form-control" [(ngModel)]="num2"/>
+<br>
+<!-- <p>Number : {{num2}}</p> -->
+<app-my-result [num1]="num1" [num2]="num2" (resultEvent) ="getResult($event)"></app-my-result>
+<br>
+
+<!-- <button class="btn btn-primary" (click)="add()">Add</button>
+<button class="btn btn-primary" (click)="sub()">Sub</button> -->

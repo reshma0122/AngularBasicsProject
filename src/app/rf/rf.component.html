@@ -1,0 +1,21 @@
+<form [formGroup]="loanForm" (ngSubmit)="submitForm()">
+    <label for="loanname">Loan Name</label>
+    <input type="text" id="loanname" name="loanname" formControlName="loanname">
+    <br>
+    <div *ngIf="loanname?.touched && loanname?.invalid" style="color: red;">
+        <small *ngIf="loanname?.errors?.['required']">Loan Name is required.</small>
+    </div>
+    <br>
+    <label for="loandescription">Loan Decription</label>
+    <textarea name="loandescription" formControlName="loandescription"></textarea>
+    <br>
+    <div *ngIf="loandescription?.touched && loandescription?.invalid" style="color: red;">
+        <small *ngIf="loandescription?.errors?.['required']">Description is required.</small>
+        <small *ngIf="loandescription?.errors?.['minlength']">Minimum 5 characters required.</small>
+        <small *ngIf="loandescription?.errors?.['maxlength']">Maximum 10 characters allowed.</small>
+    </div>
+    <br>
+    <button (click)="getLoanDetails()">Add Loan</button>
+    &nbsp;
+    <button type="submit">Submit</button>
+</form>
